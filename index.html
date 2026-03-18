@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero Section</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/rostave" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+</head>
+
+<body>
+    <div id="canvas-container"></div>
+
+    <div class="content">
+        <nav>
+            <div class="logo">
+                <img src="LOGO.png" alt="Zynloft Logo" height="40">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+
+        <div class="mobile-overlay" id="mobile-overlay">
+            <ul class="mobile-nav-links">
+                <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+                <li><a href="#services" onclick="toggleMenu()">Services</a></li>
+                <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+            </ul>
+        </div>
+
+        <main class="hero">
+            <h1>Create. Automate. Elevate.</h1>
+            <a href="#projects" class="cta-button">Get Started</a>
+        </main>
+
+        <section id="projects" class="container">
+            <div class="section-header">
+                <div class="diamond-icon"></div>
+                <h2>Projects</h2>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card left-img">
+                    <div class="project-image">
+                        <img src="dashboard.png" alt="Project Dashboard">
+                    </div>
+                    <div class="project-content">
+                        <h3>Project Name</h3>
+                        <div class="tags">
+                            <span class="tag">Technologies Used</span>
+                            <span class="tag">Technologies Used</span>
+                        </div>
+                        <p>Farneinina netral ebi ave zedonato vison y vouala as amnogehei oritesses. hov ralcisna
+                            tnosthe ariltcerras en a asnon emboes.</p>
+                        <a href="#" class="learn-more">View Project</a>
+                    </div>
+                </div>
+
+                <div class="project-card right-img">
+                    <div class="project-content">
+                        <h3>Project Name</h3>
+                        <div class="tags">
+                            <span class="tag">Technologies Used</span>
+                            <span class="tag">Technologies Used</span>
+                        </div>
+                        <p>Potaren-taelgnaot projects you a unseT cme us yovy aibers. tuse rallite ealleatfor. the
+                            sircof. ev natharves boous. the uglolty boos.</p>
+                        <a href="#" class="learn-more">View Project </a>
+                    </div>
+                    <div class="project-image">
+                        <img src="dashboard.png" alt="Project Analytics">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="container">
+            <div class="section-header">
+                <div class="diamond-icon"></div>
+                <h2>Services</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" fill="none"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Streamline workflows with intelligent automation solutions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">☁️</div>
+                    <h3>UI/UX Design</h3>
+                    <p>Scalable, secure, and robust cloud infrastructures.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" fill="none"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                        </svg>
+                    </div>
+                    <h3>Automation</h3>
+                    <p>Actionable insights powered by advanced data science.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="container about-section">
+            <div class="about-content">
+                <div class="diamond-icon"></div>
+                <h2>About Us</h2>
+                <p>We are a team of visionary engineers and designers pushing the boundaries of what's possible in the
+                    digital realm. Elevating your business through cutting-edge technology and premium design.</p>
+            </div>
+        </section>
+
+        <section id="contact" class="container contact-section">
+            <div class="contact-form-container">
+                <div class="contact-header">
+                    <h2>Let's Talk</h2>
+                    <div class="gradient-line"></div>
+                    <p>Ready to transform your business?</p>
+                </div>
+                <form class="contact-form">
+                    <div class="input-group">
+                        <input type="text" placeholder="Full Name" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" placeholder="Company" required>
+                    </div>
+                    <div class="input-group">
+                        <textarea placeholder="Message" rows="4" required></textarea>
+                    </div>
+                    <button type="button" class="submit-btn">Send Message</button>
+                    <div class="form-footer">
+                        <div class="footer-contact">
+                            <small>email</small><br>
+                            <span>hello@zynloft.com</span>
+                        </div>
+                        <div class="footer-contact">
+                            <small>Contact on your</small><br>
+                            <span>+44 505 56000</span>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        const menuToggle = document.getElementById('mobile-menu');
+        const mobileOverlay = document.getElementById('mobile-overlay');
+
+        function toggleMenu() {
+            menuToggle.classList.toggle('active');
+            mobileOverlay.classList.toggle('active');
+            document.body.style.overflow = mobileOverlay.classList.contains('active') ? 'hidden' : 'auto';
+        }
+
+        menuToggle.addEventListener('click', toggleMenu);
+    </script>
+</body>
+
+</html>
